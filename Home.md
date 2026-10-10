@@ -13,7 +13,7 @@ More information are also available:
 **If you have any questions or issues, you should have a look at the [FAQ](https://github.com/OpenCppCoverage/OpenCppCoverage/wiki/FAQ).**
 ## Your first coverage
 
-The first step is to download the latest version of [OpenCppCoverage](https://github.com/OpenCppCoverage/OpenCppCoverage/releases) and install it.
+The first step is to download the latest version of [Vcov](https://github.com/wissem01chiha/vcov/releases) and install it.
 
 Let's continue by creating a new C++ console application.
 
